@@ -1,0 +1,73 @@
+Mimari:
+blackjack_ai klasörü = flutter 
+blackjack_ai_panel klasörü = laravel
+
+Mobil için Flutter + WebView
+Panel için laravel + mysql
+
+Amaç: 
+Kullanıcıların uygulamanın ana ekranında internet sitelerine webview ile girip ekranda eğer blackjack oyunu
+farkedilirse kullanıcıya kartmı çekeceğini devam mı edeceğini ekrandaki kartları okuyup bildireceğimiz bir uygulama.
+
+Panel
+Sitemizin adı Alpexa blackjack AI. Logolar ana dizinde logolar klasöründe. Kullanacağın yere göre istediğini kullanabilirsin.
+Ana ekranda ürünümüzü(Yapay zeka ile blackjack tur tahmini) tanıtan güzel bir içerik olsun. 
+Ana ekranda üst düzey bir tasarım ve tatlı hoş temalar olsun.  
+Ana ekranda kayıt olup mobil apk dosyamızı indirebilir. 
+Ana ekranda bize ulaşın butonu ile popup açılıp mail telefon ve açıklama bilgilerini bizim admin panele gönderebilir. 
+Eğer kullanıcı zaten kayıt olmuşsa popupta bilgileri otomatik dolunsun.
+Kayıt olan kullanıcı profilinde kullanım bilgilerini ve lisans ile ilgili bilgilerini görebilir.
+
+/admin ile admin panel ekranına yönlendirilecek. 
+panel ekranında klasik panel teması olsun. 
+kullanıcıları görüp kullanıcı ekleyip kullanıcı yönetebileceğim bir menü. 
+kullanıcı listesinde lisans düğmesine tıklayınca açılacak popupta kullanıcı lisanslarını kapatıp yada aktifleştirebilmeliyim.
+kullanıcı lisans popupunda lisansın kalan günü ve lisans ile ilgili diğer tüm bilgiler gözükmeli(geçmiş lisans vs.). 
+Kullanıcı AI kullanım bedeli gibi ayrıntıları ve geçmiş AI kullanımları gibi ayrıntıları görebileceğiz(dolar bazında)
+Mobil uygulamadan gelecek Kullanıcıların giriş yapması, kayıt olması ve Ai kullanım bedeli gibi işlemler için API yapılacak burada.
+
+Tüm AI ve kullanıcı işlemleri(giriş çıkış aktiflik son kullanma vs.) için detaylı log sistemi olacak. Ve tüm logları panelde rapor halinde görebileceğim.
+Apk yükleyip versiyon ekleyebileceğim bir sayfa olacak. Böylece uygulamanın versiyon kontrolünüde gerçekleştirmiş olacağız.
+Ana ekrandaki bize ulaşın kısmından gelen tüm talepleri görebilmeliyiz. 
+Uygulama Güncelleme Sayfası: 
+Bu ekranda mobilden gelen kullanıcı son apk yı indirebilir. 
+
+Admin Ayarlar Sayfası:
+Admin panelinden OpenAI API Key ve diğer sistem ayarlarını güncelleyebileceğimiz bir sayfa olacak.
+
+Flutter Mobil Sayfalar
+Özellikler: 
+Versiyon kontrolü panelde belirtilen versiyon uygulamadaki versiyon ile aynı değilse
+güncelleme var temalı bir ekran açılacak ve bu ekran dışında hiç bir ekran olmayacak o ekranda güncelle butonuna basınca
+uygulama panelindeki uygulama güncelleme sayfasına yönlendirilecek.
+
+Cihaz Kilidi (Device Lock):
+Kullanıcı ilk giriş yaptığında cihaz ID ve Model bilgisi sisteme kaydedilecek.
+Başka bir cihazdan girmeye çalışırsa "Bu kullanıcı X cihazında zaten aktif" uyarısı verilecek ve giriş engellenecek.
+Panelden cihaz sıfırlama işlemi yapılabilecek.
+
+Sayfalar:
+1) Giriş ekranı
+Kullanıcı adı şifre soran tatlı ve blackjack tasarımına uygun bir giriş sayfası
+Kayıt ol butonu ile kayıt sayfasına 
+2) Kayıt ekranı
+Kullanıcı kaydolunca api ile panelimize istek gönderelim onaylanınca kullanıcıyı giriş ekranına yönlendir giriş yapabilsin.
+2) Ana ekran(Dashboard)
+Ana ekrana her girildiğinde kullanıcının lisansı kontrol edilecek. Ana ekranda uygun bi yerde lisansın kalan günü belirtilecek.
+Kullanıcının lisansını panel sitemizden API ile alacak. 
+Ana ekranda siteler kutu kutu listelenecek tıklanınca ilgili siteye webview ile gidecek.
+Ana ekranda istediği siteyi favorilere ekleyebilir. 
+Favori siteler en üstte gözükür. 
+Ana ekranın appbarında + işareti ve ayar işareti olacak 
++ işaretine basılırsa popup açılır ve oraya yeni bir site ekleyebilir.
+(site eklenirken http  https kontrolü ve formata uygun kaydetmek. örneğin test1.com diye yazılınca arkada https://test1.com diye kaydedebilmeli)
+Tüm siteler kullanıcın hafızasında saklanır.
+3)  WebView 
+Webview içinde sadece kullanıcnın açtığı site gözüksün ve başlat durdur butonu olsun
+Eğer başlat butonuna basılırsa kullanıcı bir blackjack oyununa girmiş demektir. 
+Ekrandaki kartları AI veya opencv ile(hangi yol daha işlevli net sonuç getirecekse onu seçelim) 
+işleyip kullanıcıya kart çekeceğini devam mı edeceğini bildirecek(tatlı bir toast ile).
+
+
+Beklenenler: 
+Her aşamada tasarım üst düzey modern ve mobil, tablet ve pc arayüzü için uygun bir tasarım yapılmalı. 

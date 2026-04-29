@@ -1,0 +1,68 @@
+# Environment
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+
+# Backups
+*.zip
+*.rar
+*.tar.gz
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+
+# === Flutter (blackjack_ai) ===
+**/.dart_tool/
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/build/
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/android/.gradle/
+**/android/app/build/
+**/android/local.properties
+**/android/captures/
+**/android/key.properties
+**/*.iml
+**/*.lock
+!pubspec.lock
+**/analysis_final.txt
+
+# === Laravel (blackjack_ai_panel) ===
+**/vendor/
+**/node_modules/
+**/public/build/
+**/public/hot/
+**/storage/*.key
+**/storage/logs/
+**/storage/framework/cache/data/
+**/storage/framework/sessions/
+**/storage/framework/views/
+**/storage/app/public/
+**/bootstrap/cache/
+**/.phpunit.result.cache
+**/Homestead.json
+**/Homestead.yaml
+**/auth.json
+**/npm-debug.log
+**/yarn-error.log
+
+# Logs
+*.log
+
+# Generated
+**/storage/debugbar/
